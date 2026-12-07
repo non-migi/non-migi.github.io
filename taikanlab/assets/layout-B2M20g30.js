@@ -1,0 +1,2 @@
+function e(e,t,n,r){if(!Number.isInteger(e)||e<1)throw RangeError(`個数は 1 以上の整数: ${e}`);let i=[];for(let a=0;a<e;a++){let o=e===1?0:-n/2+n*a/(e-1);i.push({x:Math.sin(o)*t,y:r,z:-Math.cos(o)*t})}return i}export{e as t};
+//# sourceMappingURL=layout-B2M20g30.js.map
